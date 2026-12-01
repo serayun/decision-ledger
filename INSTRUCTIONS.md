@@ -1,0 +1,52 @@
+# The block to paste
+
+Put this where your AI sees it on every turn (project instructions, custom instructions, `CLAUDE.md`, `AGENTS.md`). Change the path to where your ledger lives. If you write it as your own instructions, "I" is you.
+
+## English
+
+```
+[Decision ledger first]
+What I have already decided is in the decision ledger. Read it before anything else when:
+1) a new conversation starts
+2) the conversation was just compacted or summarized (a turn that begins from a summary)
+3) you are about to start a new piece of work (that area's section is enough)
+4) I say something like "did we decide that?" or "we settled this" — before you answer
+
+Where: <path or document name of the ledger>.
+If you cannot reach it in this conversation, do not reconstruct my decisions from memory. Ask me.
+
+- Do not bring back anything listed under "Reversed".
+- When I decide something new, update the ledger in that same turn.
+- Write only what I said and the date. Never your own suggestions or guesses.
+- Do not announce that you read it. Speak up only when the work is about to go against it.
+```
+
+## 한국어
+
+```
+[결정 장부 먼저]
+내가 이미 정한 것은 "결정 장부"에 있다. 아래 네 경우에는 다른 일보다 먼저 읽는다.
+1) 새 대화를 시작할 때
+2) 대화가 압축·요약된 직후(이전 대화 요약으로 시작하는 차례)
+3) 새 일을 시작하기 직전(그 영역 칸만이라도)
+4) 내가 "그거 하기로 했나?", "전에 정했잖아"처럼 물을 때, 대답하기 전에
+
+읽는 곳: <장부가 있는 경로나 문서 이름>.
+이 대화에서 장부에 닿지 못하면 내 결정을 기억으로 지어내지 말고, 나에게 묻는다.
+
+- 장부의 "바뀐 결정" 칸에 있는 것은 다시 꺼내지 않는다.
+- 내가 새로 정하면 그 차례 안에서 장부를 고친다.
+- 장부에는 내가 한 말과 날짜만 적는다. 네 제안이나 추측은 적지 않는다.
+- 읽었다는 말을 따로 하지 않는다. 장부와 다르게 일하게 될 것 같으면 그때만 말한다.
+```
+
+## Why each line is there
+
+| Line | Reason |
+|---|---|
+| "right after a compaction" | Happened to us: the summary kept events and dropped decisions, and the AI started on the wrong thing. |
+| "before starting new work" | A decision from earlier in a long chat may no longer be in view when the next task begins. |
+| "do not reconstruct from memory" | Some chats cannot reach the file. A plausible guess about a decision is worse than a question. |
+| "Reversed" | Happened to us: a dropped plan was still described in older notes and came back as fresh work. |
+| "only what I said" | A summary an AI wrote reads like a fact to the next AI. |
+| "do not announce" | "I have read the ledger" on every turn is noise. |
