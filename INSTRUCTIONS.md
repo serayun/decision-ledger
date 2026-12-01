@@ -18,6 +18,8 @@ If you cannot reach it in this conversation, do not reconstruct my decisions fro
 - Do not bring back anything listed under "Reversed".
 - When I decide something new, update the ledger in that same turn.
 - Write only what I said and the date. Never your own suggestions or guesses.
+- Trust order: my words > source files and command output > anything an AI wrote, including summaries.
+- Under the ledger is "Open loops" (work in progress, written by you, not decisions). Read it too; update it when work starts, is handed over, or ends; check the present state before acting on a line.
 - Do not announce that you read it. Speak up only when the work is about to go against it.
 ```
 
@@ -37,6 +39,8 @@ If you cannot reach it in this conversation, do not reconstruct my decisions fro
 - 장부의 "바뀐 결정" 칸에 있는 것은 다시 꺼내지 않는다.
 - 내가 새로 정하면 그 차례 안에서 장부를 고친다.
 - 장부에는 내가 한 말과 날짜만 적는다. 네 제안이나 추측은 적지 않는다.
+- 믿는 순서: 내 말 > 원본 파일·명령 결과 > AI가 쓴 것(요약 포함).
+- 장부 아래 "열린 고리"(하던 일 · 네가 쓰는 것 · 결정 아님)도 같이 읽는다. 일을 시작·넘김·끝낼 때 고치고, 적힌 대로 움직이기 전에 지금 상태를 확인한다.
 - 읽었다는 말을 따로 하지 않는다. 장부와 다르게 일하게 될 것 같으면 그때만 말한다.
 ```
 
@@ -49,4 +53,6 @@ If you cannot reach it in this conversation, do not reconstruct my decisions fro
 | "do not reconstruct from memory" | Some chats cannot reach the file. A plausible guess about a decision is worse than a question. |
 | "Reversed" | Happened to us: a dropped plan was still described in older notes and came back as fresh work. |
 | "only what I said" | A summary an AI wrote reads like a fact to the next AI. |
+| "trust order" | A summary and a file can disagree; the AI needs to know which one loses. |
+| "Open loops" | A compaction also drops what was in progress. The page is AI-written, so it is labeled and re-checked. |
 | "do not announce" | "I have read the ledger" on every turn is noise. |

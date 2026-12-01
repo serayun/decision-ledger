@@ -2,11 +2,11 @@
 
 **A one-page rule so your AI stops reopening decisions you already made.**
 
-Not a memory tool. No database, no server, no install. One Markdown file, four moments when the AI must read it, and one section for decisions that were reversed.
+Not a memory tool. No database, no server, no install. One Markdown file, four moments when the AI must read it, a section for decisions that were reversed, and a short page for work in progress.
 
 한국어: [README.ko.md](README.ko.md)
 
-> Status: day 1. We wrote this on 2026-12-01, the morning it went wrong for us, and we are using it now. We will add what it caught and what it missed after two weeks of real use. Nothing here is proven yet.
+> Status: day 1 (v0.2). We wrote this on 2026-12-01, the morning it went wrong for us, and we are using it now. Rules 7–9 were added the same afternoon. We will add what it caught and what it missed after two weeks of real use. Nothing here is proven yet.
 
 ## The morning it went wrong
 
@@ -38,13 +38,15 @@ A single Markdown file with a section per area of work and one last section, **R
 
 ### 3. Only the person's words, with a date
 
-A line goes in when the person decides something. It is their decision, in short form or quoted, with the date they said it.
+A line goes in when the person decides something. It is their decision, in short form or quoted, with the date they said it. If they gave a reason, keep it in their words. If they did not, leave it out; do not supply one.
 
 Not in the ledger: the AI's suggestions, summaries, guesses, plans, "probably", other people's opinions. A record an AI wrote reads as confident even when it is wrong, and the next AI will believe it. The ledger stays trustworthy because nothing in it is the AI's own idea.
 
 ### 4. Reversed decisions are kept, not deleted
 
 When a decision is overturned, the old line moves to **Reversed** as `old thing → date, now new thing`. That section is a do-not-reopen list. Without it, the AI finds the old idea in some older note, thinks it is clever, and brings it back.
+
+A line the AI wrote down wrongly is different: remove it and leave `withdrawn (written in error)` so nobody mistakes it for a reversal.
 
 ### 5. Write in the same turn
 
@@ -54,9 +56,23 @@ When the person decides, the ledger is updated in that turn. "I'll note that" wi
 
 If the same AI runs in several places (a chat app, scheduled runs, a CLI agent), one of them writes the ledger — the one talking with the person. The others read only. If a read-only one is asked for something the ledger contradicts, it says so and leaves it for the writer.
 
+### 7. A fixed order of trust
+
+The person's own words > source files and command output > anything an AI wrote (summaries, handoffs, notes, this assistant's memory of the chat). A lower one never overrules a higher one. When two notes disagree, do not delete either; say which kind of disagreement it is — changed over time, corrected by the person, different scope, or a real contradiction — and ask the person only about real contradictions.
+
+### 8. Open loops: one more short page
+
+Decisions are not the only thing a compaction drops. So is "what was I in the middle of". Below the ledger, keep a page of open loops in four groups: **in progress**, **waiting on**, **needs the person's decision**, **later**. Twelve lines at most; delete a line when it is done.
+
+This page is written by the AI, so it is labeled as such and it is **not** a decision. It records "this was the state when I wrote it". Check the present state before acting on it. It is read at the same four moments and updated when work starts, is handed over, or ends.
+
+### 9. Summaries are extracts from the past
+
+A compaction summary or a handoff note is a picture of an earlier moment. Old values inside it are not current facts. Label handoffs that way, and when a summary and the ledger differ, the ledger wins.
+
 ## Use it
 
-1. Copy [`LEDGER.template.md`](LEDGER.template.md) to wherever your AI can always read it, and fill in what you have already decided. Ten lines is a fine start.
+1. Copy [`LEDGER.template.md`](LEDGER.template.md) to wherever your AI can always read it, and fill in what you have already decided. Ten lines is a fine start. Add [`LOOPS.template.md`](LOOPS.template.md) under it (same file is simplest).
 2. Paste the block in [`INSTRUCTIONS.md`](INSTRUCTIONS.md) into the place your AI sees on **every** turn: project instructions, custom instructions, `CLAUDE.md`, `AGENTS.md`. This matters more than the skill. A skill has to be opened; instructions are still in front of the AI after a compaction.
 3. Optional: add [`SKILL.md`](SKILL.md) as an agent skill for the details (how to write lines, how to trim, the weekly check).
 4. Open a new chat and ask "can you see the ledger rule?". Then ask about something you decided.
@@ -72,13 +88,16 @@ It works with any assistant that can read a file and has standing instructions. 
 ## Limits we know about
 
 - One day of use. One confirmed case so far: a brand-new chat read the ledger first and answered from it.
-- It only covers decisions. "What did we find out about X?" is a different problem.
+- It only covers decisions and work in progress. "What did we find out about X?" is a different problem.
+- The open-loops page is AI-written, which is exactly the kind of note rule 3 distrusts. We keep it short, labeled and checked against the present for that reason; we do not yet know if that is enough.
 - It depends on the writer being honest about rule 3. If the AI starts adding its own conclusions, the ledger turns into one more confident-sounding note.
 - The person still has to decide things out loud. Silence is not a decision and is not written down.
 
 ## Where the idea comes from
 
 Decision records are old (architecture decision records, meeting minutes). The idea of an AI maintaining its own Markdown notes is from Andrej Karpathy's "LLM wiki". What we added is small: fixed read moments, the person's words only, and a do-not-reopen section — all three from one bad morning.
+
+Rules 7–9 come from an older, much heavier memory system of our own (a database, embeddings, a server, thirty-odd documents). We took its ideas — a trust order, lifecycle instead of deletion, open loops, handoffs marked as historical — and left the machinery behind. Anything that needs search to be found is something an AI can fail to look for.
 
 ## License
 

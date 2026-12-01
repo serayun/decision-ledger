@@ -29,9 +29,23 @@ Do not tell the person you read it. Say something only when the work is about to
 - One line: `- MM-DD <what was decided>.` Use the date the person said it. Quote them when their words are short.
 - Not written: ideas in passing, the assistant's proposals, other people's opinions, plans, anything with "probably".
 - When the assistant proposed something and the person agreed in general, write the decision at the level they agreed to ("going with X"), not the assistant's detailed steps.
+- If the person gave a reason, keep it in their words. If not, leave it out.
 - Reversal: delete the old line and add `- <old> → MM-DD, now <new>.` under "Reversed". That section is a do-not-reopen list.
+- A line the assistant wrote wrongly: remove it and leave `withdrawn (written in error)`, so it is not read as a reversal.
 - Never in the ledger: passwords, keys, payment details, personal identifiers, private paths.
 - When an area passes about eight lines, merge the old and obvious ones. Keep the file under 12,000 characters so it can always be read whole.
+
+## Trust order
+
+The person's words > source files and command output > anything an AI wrote (summaries, handoffs, notes). When two records disagree, delete neither; name the kind — changed over time, corrected by the person, different scope, real contradiction — and ask the person only about real contradictions. A summary or handoff is an extract from the past; when it differs from the ledger, the ledger wins.
+
+## Open loops
+
+Under the ledger, one short page in four groups: in progress / waiting on / needs the person's decision / later.
+
+- Written by the assistant and labeled so. It is not a decision and never moves into the ledger by itself.
+- A line means "this was the state when written". Check the present state before acting on it.
+- Read at the same four moments. Update when work starts, is handed over, or ends. Twelve lines at most; delete finished lines.
 
 ## Several runtimes of one assistant
 
