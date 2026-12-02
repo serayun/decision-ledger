@@ -34,7 +34,7 @@ A single Markdown file with a section per area of work and one last section, **R
 4. Just before acting on anything the ledger names — a tool, a channel, a product, a person's role.
 5. The person says something like "did we decide that?" or "we settled this already" — before answering.
 
-Moment 4 is the narrow one, and probably the easiest to follow: both of our original mistakes were a tool and a channel the notes had named.
+Moment 4 is the narrow one, and probably the easiest to follow: our original mistake was exactly this, a tool the notes had named.
 
 ### 3. Only the person's words, with a date
 
