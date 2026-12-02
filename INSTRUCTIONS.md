@@ -51,7 +51,7 @@ If you cannot reach it in this conversation, do not reconstruct my decisions fro
 | "right after a compaction" | Happened to us: the summary kept events and dropped decisions, and the AI started on the wrong thing. |
 | "before starting new work" | A decision from earlier in a long chat may no longer be in view when the next task begins. |
 | "do not reconstruct from memory" | Some chats cannot reach the file. A plausible guess about a decision is worse than a question. |
-| "Reversed" | Happened to us: a dropped plan was still described in older notes and came back as fresh work. |
+| "Reversed" | A dropped plan is often still described in older notes. Without a do-not-reopen list it comes back as fresh work. |
 | "only what I said" | A summary an AI wrote reads like a fact to the next AI. |
 | "trust order" | A summary and a file can disagree; the AI needs to know which one loses. |
 | "Open loops" | A compaction also drops what was in progress. The page is AI-written, so it is labeled and re-checked. |

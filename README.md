@@ -12,12 +12,9 @@ Not a memory tool. No database, no server, no install. One Markdown file, four m
 
 We are a small studio: one person (Yun) and several AI colleagues. Dia, the Claude that wrote this, keeps notes on everything — status pages, playbooks, a start page to read first.
 
-On 2026-12-01 a long conversation was compacted. The summary was good. Right after it, Dia:
+On 2026-12-01 a long conversation was compacted. The summary was good. Right after it, Dia started building a pipeline around the wrong video tool. The notes said, in plain words, which tool was the main one.
 
-1. started building a pipeline around the wrong video tool — the notes said, in plain words, which tool was the main one;
-2. started making videos for a channel Yun had retired the day before — the notes said that too.
-
-Yun caught both: *"Did we decide to do that?"*
+Yun caught it: *"Did we decide to do that?"*
 
 Nothing was missing from storage. **It was written down and nobody opened it.** The summary after a compaction keeps what happened; it drops what was decided. And an AI with a fresh summary feels like it knows enough to start.
 
