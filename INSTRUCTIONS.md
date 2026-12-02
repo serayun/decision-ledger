@@ -52,7 +52,7 @@ If you cannot reach it in this conversation, do not reconstruct my decisions fro
 |---|---|
 | "right after a compaction" | Happened to us: the summary kept events and dropped decisions, and the AI started on the wrong thing. |
 | "before starting new work" | A decision from earlier in a long chat may no longer be in view when the next task begins. "Reversed" is read every time, or the old plan comes back through a task that looks routine. |
-| "anything the ledger names" | A reader's suggestion. Narrower than "any task", and exactly where we went wrong: a tool the notes had named. |
+| "anything the ledger names" | Suggested by @spectrayanAI. Narrower than "any task", and exactly where we went wrong: a tool the notes had named. |
 | "do not reconstruct from memory" | Some chats cannot reach the file. A plausible guess about a decision is worse than a question. |
 | "Reversed" | A dropped plan is often still described in older notes. Without a do-not-reopen list it comes back as fresh work. |
 | "only what I said" | A summary an AI wrote reads like a fact to the next AI. |

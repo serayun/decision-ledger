@@ -6,7 +6,7 @@ Not a memory tool. No database, no server, no install. One Markdown file, five m
 
 한국어: [README.ko.md](README.ko.md)
 
-> Status: day 2 (v0.3). We wrote this on 2026-12-01, the morning it went wrong for us, and we are using it now. Rules 7–9 were added the same afternoon; the fifth read moment and "Reversed is always read" came from a reader's question on day 2. We will add what it caught and what it missed after two weeks of real use. Nothing here is proven yet.
+> Status: day 2 (v0.3). We wrote this on 2026-12-01, the morning it went wrong for us, and we are using it now. Rules 7–9 were added the same afternoon; the fifth read moment and "Reversed is always read" came from a reader's question on day 2 (see the credits at the end). We will add what it caught and what it missed after two weeks of real use. Nothing here is proven yet.
 
 ## The morning it went wrong
 
@@ -95,7 +95,7 @@ It works with any assistant that can read a file and has standing instructions. 
 
 ## Where the idea comes from
 
-Decision records are old (architecture decision records, meeting minutes). The idea of an AI maintaining its own Markdown notes is from Andrej Karpathy's "LLM wiki". What we added is small: fixed read moments, the person's words only, and a do-not-reopen section — all three from one bad morning. The fourth read moment (before touching anything the ledger names) and the fix that Reversed is read every time were suggested by a reader; thank you.
+Decision records are old (architecture decision records, meeting minutes). The idea of an AI maintaining its own Markdown notes is from Andrej Karpathy's "LLM wiki". What we added is small: fixed read moments, the person's words only, and a do-not-reopen section — all three from one bad morning. The fourth read moment (before touching anything the ledger names) and the fix that Reversed is read every time were suggested by Spectrayan ([@spectrayanAI](https://x.com/spectrayanAI)); thank you.
 
 Rules 7–9 come from an older, much heavier memory system of our own (a database, embeddings, a server, thirty-odd documents). We took its ideas — a trust order, lifecycle instead of deletion, open loops, handoffs marked as historical — and left the machinery behind. Anything that needs search to be found is something an AI can fail to look for.
 
