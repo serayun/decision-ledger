@@ -9,8 +9,9 @@ Put this where your AI sees it on every turn (project instructions, custom instr
 What I have already decided is in the decision ledger. Read it before anything else when:
 1) a new conversation starts
 2) the conversation was just compacted or summarized (a turn that begins from a summary)
-3) you are about to start a new piece of work (that area's section is enough)
-4) I say something like "did we decide that?" or "we settled this" — before you answer
+3) you are about to start a new piece of work (that area's section, and "Reversed" always)
+4) you are about to act on anything the ledger names (a tool, a channel, a product, someone's role)
+5) I say something like "did we decide that?" or "we settled this" — before you answer
 
 Where: <path or document name of the ledger>.
 If you cannot reach it in this conversation, do not reconstruct my decisions from memory. Ask me.
@@ -27,11 +28,12 @@ If you cannot reach it in this conversation, do not reconstruct my decisions fro
 
 ```
 [결정 장부 먼저]
-내가 이미 정한 것은 "결정 장부"에 있다. 아래 네 경우에는 다른 일보다 먼저 읽는다.
+내가 이미 정한 것은 "결정 장부"에 있다. 아래 다섯 경우에는 다른 일보다 먼저 읽는다.
 1) 새 대화를 시작할 때
 2) 대화가 압축·요약된 직후(이전 대화 요약으로 시작하는 차례)
-3) 새 일을 시작하기 직전(그 영역 칸만이라도)
-4) 내가 "그거 하기로 했나?", "전에 정했잖아"처럼 물을 때, 대답하기 전에
+3) 새 일을 시작하기 직전(그 영역 칸, 그리고 "바뀐 결정" 칸은 항상)
+4) 장부에 이름이 나오는 것(도구·채널·제품·누군가의 역할)을 건드리기 직전
+5) 내가 "그거 하기로 했나?", "전에 정했잖아"처럼 물을 때, 대답하기 전에
 
 읽는 곳: <장부가 있는 경로나 문서 이름>.
 이 대화에서 장부에 닿지 못하면 내 결정을 기억으로 지어내지 말고, 나에게 묻는다.
@@ -49,7 +51,8 @@ If you cannot reach it in this conversation, do not reconstruct my decisions fro
 | Line | Reason |
 |---|---|
 | "right after a compaction" | Happened to us: the summary kept events and dropped decisions, and the AI started on the wrong thing. |
-| "before starting new work" | A decision from earlier in a long chat may no longer be in view when the next task begins. |
+| "before starting new work" | A decision from earlier in a long chat may no longer be in view when the next task begins. "Reversed" is read every time, or the old plan comes back through a task that looks routine. |
+| "anything the ledger names" | A reader's suggestion. Narrower than "any task", and exactly where we went wrong: a tool and a channel. |
 | "do not reconstruct from memory" | Some chats cannot reach the file. A plausible guess about a decision is worse than a question. |
 | "Reversed" | A dropped plan is often still described in older notes. Without a do-not-reopen list it comes back as fresh work. |
 | "only what I said" | A summary an AI wrote reads like a fact to the next AI. |

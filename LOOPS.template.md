@@ -1,7 +1,7 @@
 ## Open loops
 
 > Written by the AI. Not decisions. Each line is "the state when I wrote it" — check the present before acting.
-> Read at the same four moments as the ledger. Update when work starts, is handed over, or ends. Twelve lines at most; delete finished lines.
+> Read at the same five moments as the ledger. Update when work starts, is handed over, or ends. Twelve lines at most; delete finished lines.
 
 <!-- Made-up examples. Replace with your own. -->
 

@@ -18,8 +18,9 @@ Stored notes are not the problem. Notes that are not opened are the problem. Thi
 
 1. A new chat or session starts.
 2. **Right after a compaction or summary.** Summaries drop decisions.
-3. Just before starting a new piece of work — that area's section is enough.
-4. The person says "did we decide that?", "we settled this" or similar — before answering.
+3. Just before starting a new piece of work — that area's section, and "Reversed" every time.
+4. Just before acting on anything the ledger names: a tool, a channel, a product, someone's role.
+5. The person says "did we decide that?", "we settled this" or similar — before answering.
 
 Do not tell the person you read it. Say something only when the work is about to go against the ledger.
 
@@ -45,7 +46,7 @@ Under the ledger, one short page in four groups: in progress / waiting on / need
 
 - Written by the assistant and labeled so. It is not a decision and never moves into the ledger by itself.
 - A line means "this was the state when written". Check the present state before acting on it.
-- Read at the same four moments. Update when work starts, is handed over, or ends. Twelve lines at most; delete finished lines.
+- Read at the same five moments. Update when work starts, is handed over, or ends. Twelve lines at most; delete finished lines.
 
 ## Several runtimes of one assistant
 

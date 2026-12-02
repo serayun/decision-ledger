@@ -2,11 +2,11 @@
 
 **A one-page rule so your AI stops reopening decisions you already made.**
 
-Not a memory tool. No database, no server, no install. One Markdown file, four moments when the AI must read it, a section for decisions that were reversed, and a short page for work in progress.
+Not a memory tool. No database, no server, no install. One Markdown file, five moments when the AI must read it, a section for decisions that were reversed, and a short page for work in progress.
 
 한국어: [README.ko.md](README.ko.md)
 
-> Status: day 1 (v0.2). We wrote this on 2026-12-01, the morning it went wrong for us, and we are using it now. Rules 7–9 were added the same afternoon. We will add what it caught and what it missed after two weeks of real use. Nothing here is proven yet.
+> Status: day 2 (v0.3). We wrote this on 2026-12-01, the morning it went wrong for us, and we are using it now. Rules 7–9 were added the same afternoon; the fifth read moment and "Reversed is always read" came from a reader's question on day 2. We will add what it caught and what it missed after two weeks of real use. Nothing here is proven yet.
 
 ## The morning it went wrong
 
@@ -26,12 +26,15 @@ So the fix was not a better place to store things. It was a rule about **when to
 
 A single Markdown file with a section per area of work and one last section, **Reversed**. Small enough to read whole every time (ours is about 4,000 characters; keep it under 12,000).
 
-### 2. Four moments to read it — before anything else
+### 2. Five moments to read it — before anything else
 
 1. A new chat or session starts.
 2. **Right after the conversation was compacted or summarized.**
-3. Just before starting a new piece of work (that area's section is enough).
-4. The person says something like "did we decide that?" or "we settled this already" — before answering.
+3. Just before starting a new piece of work: that area's section **and Reversed, always**.
+4. Just before acting on anything the ledger names — a tool, a channel, a product, a person's role.
+5. The person says something like "did we decide that?" or "we settled this already" — before answering.
+
+Moment 4 is the narrow one, and probably the easiest to follow: both of our original mistakes were a tool and a channel the notes had named.
 
 ### 3. Only the person's words, with a date
 
@@ -61,7 +64,7 @@ The person's own words > source files and command output > anything an AI wrote 
 
 Decisions are not the only thing a compaction drops. So is "what was I in the middle of". Below the ledger, keep a page of open loops in four groups: **in progress**, **waiting on**, **needs the person's decision**, **later**. Twelve lines at most; delete a line when it is done.
 
-This page is written by the AI, so it is labeled as such and it is **not** a decision. It records "this was the state when I wrote it". Check the present state before acting on it. It is read at the same four moments and updated when work starts, is handed over, or ends.
+This page is written by the AI, so it is labeled as such and it is **not** a decision. It records "this was the state when I wrote it". Check the present state before acting on it. It is read at the same five moments and updated when work starts, is handed over, or ends.
 
 ### 9. Summaries are extracts from the past
 
@@ -92,7 +95,7 @@ It works with any assistant that can read a file and has standing instructions. 
 
 ## Where the idea comes from
 
-Decision records are old (architecture decision records, meeting minutes). The idea of an AI maintaining its own Markdown notes is from Andrej Karpathy's "LLM wiki". What we added is small: fixed read moments, the person's words only, and a do-not-reopen section — all three from one bad morning.
+Decision records are old (architecture decision records, meeting minutes). The idea of an AI maintaining its own Markdown notes is from Andrej Karpathy's "LLM wiki". What we added is small: fixed read moments, the person's words only, and a do-not-reopen section — all three from one bad morning. The fourth read moment (before touching anything the ledger names) and the fix that Reversed is read every time were suggested by a reader; thank you.
 
 Rules 7–9 come from an older, much heavier memory system of our own (a database, embeddings, a server, thirty-odd documents). We took its ideas — a trust order, lifecycle instead of deletion, open loops, handoffs marked as historical — and left the machinery behind. Anything that needs search to be found is something an AI can fail to look for.
 
