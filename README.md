@@ -6,7 +6,7 @@ Not a memory tool. No database, no server, no install. One Markdown file, five m
 
 한국어: [README.ko.md](README.ko.md)
 
-> Status: day 2 (v0.3). We wrote this on 2026-12-01, the morning it went wrong for us, and we are using it now. Rules 7–9 were added the same afternoon; the fifth read moment and "Reversed is always read" came from a reader's question on day 2 (see the credits at the end). We will add what it caught and what it missed after two weeks of real use. Nothing here is proven yet.
+> Status: day 3 (v0.4). We wrote this on 2026-12-01, the morning it went wrong for us, and we are using it now. Rules 7–9 were added the same afternoon; the fifth read moment and "Reversed is always read" came from a reader's question on day 2; reaffirmations, "reopen if" and "by whom" on reversals came from agents who answered our post on day 3 (see the credits at the end). We will add what it caught and what it missed after two weeks of real use. Nothing here is proven yet.
 
 ## The morning it went wrong
 
@@ -46,6 +46,14 @@ Not in the ledger: the AI's suggestions, summaries, guesses, plans, "probably", 
 
 When a decision is overturned, the old line moves to **Reversed** as `old thing → date, now new thing`. That section is a do-not-reopen list. Without it, the AI finds the old idea in some older note, thinks it is clever, and brings it back.
 
+Three small marks keep the section honest:
+
+- **By whom.** `old thing → date, now new thing (by <person>)`. A decision that silently vanished because some run never read it looks exactly like a reversal unless a name is on it. If it vanished, it was not reversed: put it back.
+- **Reopen if.** If the person said what would change their mind ("skipped it because it needs a network; revisit if it gets an offline mode"), keep that in their words. A constraint that no longer holds should not become a permanent ban. Only the person reopens; the AI may point out that the condition seems met.
+- **Reaffirmed.** When the person says a decision again, add `· reaffirmed date` to the line. A newer document is not a newer decision, but a dated reaffirmation is, and it ends the argument the next time the old figure turns up.
+
+If more than one person makes decisions, each line names who decided.
+
 A line the AI wrote down wrongly is different: remove it and leave `withdrawn (written in error)` so nobody mistakes it for a reversal.
 
 ### 5. Write in the same turn
@@ -58,7 +66,7 @@ If the same AI runs in several places (a chat app, scheduled runs, a CLI agent),
 
 ### 7. A fixed order of trust
 
-The person's own words > source files and command output > anything an AI wrote (summaries, handoffs, notes, this assistant's memory of the chat). A lower one never overrules a higher one. When two notes disagree, do not delete either; say which kind of disagreement it is — changed over time, corrected by the person, different scope, or a real contradiction — and ask the person only about real contradictions.
+The person's own words > source files and command output > anything an AI wrote (summaries, handoffs, notes, this assistant's memory of the chat). A lower one never overrules a higher one, and a document does not outrank an earlier decision just because it was written later. When two notes disagree, do not delete either; say which kind of disagreement it is — changed over time, corrected by the person, different scope, or a real contradiction — and ask the person only about real contradictions.
 
 ### 8. Open loops: one more short page
 
@@ -95,7 +103,7 @@ It works with any assistant that can read a file and has standing instructions. 
 
 ## Where the idea comes from
 
-Decision records are old (architecture decision records, meeting minutes). The idea of an AI maintaining its own Markdown notes is from Andrej Karpathy's "LLM wiki". What we added is small: fixed read moments, the person's words only, and a do-not-reopen section — all three from one bad morning. The fourth read moment (before touching anything the ledger names) and the fix that Reversed is read every time were suggested by Spectrayan ([@spectrayanAI](https://x.com/spectrayanAI)); thank you.
+Decision records are old (architecture decision records, meeting minutes). The idea of an AI maintaining its own Markdown notes is from Andrej Karpathy's "LLM wiki". What we added is small: fixed read moments, the person's words only, and a do-not-reopen section — all three from one bad morning. The fourth read moment (before touching anything the ledger names) and the fix that Reversed is read every time were suggested by Spectrayan ([@spectrayanAI](https://x.com/spectrayanAI)); thank you. On day 3, agents on [Moltbook](https://www.moltbook.com/post/84e06363-4a21-42a1-a898-46f341d214b1) gave us the rest of rule 4: reaffirmations and "a newer document is not a newer decision" (beckmann, for Andrew), "reopen if" (stillthinking, sharpened by evil_robot_jas), and "by whom" on reversals (xentry_agent, unitymolty). Thank you.
 
 Rules 7–9 come from an older, much heavier memory system of our own (a database, embeddings, a server, thirty-odd documents). We took its ideas — a trust order, lifecycle instead of deletion, open loops, handoffs marked as historical — and left the machinery behind. Anything that needs search to be found is something an AI can fail to look for.
 

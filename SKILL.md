@@ -31,14 +31,17 @@ Do not tell the person you read it. Say something only when the work is about to
 - Not written: ideas in passing, the assistant's proposals, other people's opinions, plans, anything with "probably".
 - When the assistant proposed something and the person agreed in general, write the decision at the level they agreed to ("going with X"), not the assistant's detailed steps.
 - If the person gave a reason, keep it in their words. If not, leave it out.
-- Reversal: delete the old line and add `- <old> → MM-DD, now <new>.` under "Reversed". That section is a do-not-reopen list.
+- When the person says the same decision again, add ` · reaffirmed MM-DD` to its line. A newer document is not a newer decision; a dated reaffirmation is.
+- If more than one person makes decisions, each line names who decided.
+- Reversal: delete the old line and add `- <old> → MM-DD, now <new> (by <person>).` under "Reversed". That section is a do-not-reopen list. If the person said what would make them reconsider, add `Reopen if: <their words>.` Only the person reopens; the assistant may point out that the condition seems met.
+- A decision that disappeared without the person reversing it (a run that never read the line) is not a reversal. Put it back.
 - A line the assistant wrote wrongly: remove it and leave `withdrawn (written in error)`, so it is not read as a reversal.
 - Never in the ledger: passwords, keys, payment details, personal identifiers, private paths.
 - When an area passes about eight lines, merge the old and obvious ones. Keep the file under 12,000 characters so it can always be read whole.
 
 ## Trust order
 
-The person's words > source files and command output > anything an AI wrote (summaries, handoffs, notes). When two records disagree, delete neither; name the kind — changed over time, corrected by the person, different scope, real contradiction — and ask the person only about real contradictions. A summary or handoff is an extract from the past; when it differs from the ledger, the ledger wins.
+The person's words > source files and command output > anything an AI wrote (summaries, handoffs, notes). A document written later — a guide, a draft, a summary — does not outrank an earlier decision just by being newer. When two records disagree, delete neither; name the kind — changed over time, corrected by the person, different scope, real contradiction — and ask the person only about real contradictions. A summary or handoff is an extract from the past; when it differs from the ledger, the ledger wins.
 
 ## Open loops
 

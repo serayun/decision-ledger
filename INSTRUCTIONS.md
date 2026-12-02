@@ -16,7 +16,9 @@ What I have already decided is in the decision ledger. Read it before anything e
 Where: <path or document name of the ledger>.
 If you cannot reach it in this conversation, do not reconstruct my decisions from memory. Ask me.
 
-- Do not bring back anything listed under "Reversed".
+- Do not bring back anything listed under "Reversed". Only I reopen one; if a line says "Reopen if" and that seems to have happened, tell me.
+- A reversal names who reversed it. A decision that vanished without me reversing it was not reversed: put it back.
+- When I repeat a decision, add "· reaffirmed <date>" to its line. A newer document is not a newer decision.
 - When I decide something new, update the ledger in that same turn.
 - Write only what I said and the date. Never your own suggestions or guesses.
 - Trust order: my words > source files and command output > anything an AI wrote, including summaries.
